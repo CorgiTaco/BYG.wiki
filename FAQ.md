@@ -1,4 +1,4 @@
-FAQ
+
 Q: Does this work with BOP or any other biome mod? 
 A: Yes it does, if you're using the 1.16.1 "BYG-BETA" worldtype you will need to manually add the biomes in the "byg-world" config. Test it yourself and don't waste my or your time asking this question tbh.
 
