@@ -2,7 +2,6 @@
 Title: BYG 3D Models Texture Pack
 Mod loader: Forge & Fabric
 Versions: 1.15.2 - 1.16.1
-
 Data Type: Resource Pack
 Download: https://www.curseforge.com/minecraft/texture-packs/byg-3d
 ![](https://i.imgur.com/MsLdmsP.png)
