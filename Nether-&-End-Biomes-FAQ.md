@@ -3,7 +3,7 @@
 ## 1. Download **[NBTExplorer](https://github.com/jaquadro/NBTExplorer/releases)**
 
 
-## 2. Open your world's `level.dat` file and navigate to the nether/end's biome source ID(highlighted in blue): 
+## 2. Open your world's `level.dat` file and navigate to the nether/end's biome source ID(highlighted in blue)
 
 ![](https://i.imgur.com/AZRxGRF.png)
 
