@@ -3,9 +3,9 @@
 ## 1. Download **[NBTExplorer](https://github.com/jaquadro/NBTExplorer/releases)**
 
 
-## 2. Open your world's `level.dat` file and navigate to the nether/end's biome source: ![](https://i.imgur.com/AZRxGRF.png)
+## 2. Open your world's `level.dat` file and navigate to the nether/end's biome source ID(highlighted in blue): ![](https://i.imgur.com/AZRxGRF.png)
 
-## 3.Double click the biome source ID to edit and change the values to BYG's Biome Source ID
+## 3.Double click the biome source ID to edit and change the values to BYG's Biome Source ID to the ID for your version
 ### Forge 1.16 
 >End: `byg:bygend`
 
