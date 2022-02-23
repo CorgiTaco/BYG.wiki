@@ -24,7 +24,7 @@ __Fabric__
 # 1.18+
 1. Create a new world.
 2. Teleport to the end and ensure that BYG's biomes generate.
-3. Open the world you want to spawn byg's end biomes.
+3. Open the world's `level.dat`(in the world's save directory) you want to spawn byg's end biomes.
 4. Delete the highlighted nbt data(or the one ending in `nether` if you want the nether) in the image below.
 
 ![image](https://user-images.githubusercontent.com/66983020/155420409-579b29f0-342e-4d85-ba6b-10eb1ae57424.png)
