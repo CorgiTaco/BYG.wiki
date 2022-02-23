@@ -14,6 +14,11 @@
 >Nether: `byg:bygnether`
 
 ### Fabric 1.16
->End: byg:byg_end
+>End: `byg:byg_end`
 
->Nether byg:byg_nether
+>Nether `byg:byg_nether`
+
+### Forge & Fabric 1.18
+> End: `byg:end`
+
+> Nether: `byg:nether`
