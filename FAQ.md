@@ -12,7 +12,7 @@ Q: Where does Pendorite and Ametrine spawn?
 Pendorite is found in the Forest Fault. Ametrine is found in the Guiana Shield. Under y 56.
 
 Q: Does BYG have a wiki?
-Yes, https://bygmc.weebly.com/(currently incomplete but has all biomes)
+Yes, https://oh-the-biomes-youll-go.fandom.com/wiki/Oh_The_Biomes_You%27ll_Go_Wiki
 
 Q: Where do i translate?
 Please submit a PR.
