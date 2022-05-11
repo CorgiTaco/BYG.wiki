@@ -31,9 +31,9 @@ The datapack structure is as follows: `datapack/data/namespace(modid)/worldgen/w
 within each of these directories are configurations for the different types of world gen objects
 
 ## `biome` 
-Biomes contain the following information in the Minecraft world:
-* Carvers - These are the small caves that generate and should not be confused with noise caves. They have both `air` & `liquid` filling blocks.
-* Category - The category most related to this biome. Bare in mind Category as of 1.18 has been replaced with biome tags in most places within MC, and is marked for removal in 1.19! Category may be any of the following values:
+Biomes contain the following information used by the Minecraft world:
+* `carvers` - These are the small caves that generate and should not be confused with noise caves. They have both `air` & `liquid` filling stages and use several `configured_carver`.
+* `category` - The category most related to this biome. Bare in mind Category as of 1.18 has been replaced with biome tags in most places within MC, and is marked for removal in 1.19! Category may be any of the following values:
 `none`,
 `taiga`,
 `extreme_hills`,
@@ -53,3 +53,17 @@ Biomes contain the following information in the Minecraft world:
 `nether`,
 `underground`,
 `mountain`.
+* `downfall` - effectively humidity and is used by fire to determine the flammability in this biome, higher value means more humid.
+* `effects` - The CLIENT ONLY information stored within this biome.
+* `features` - 11 lists of `placed_feature`s for each generation step of the `FEATURES` generation stage. The json & `FEATURES` generation stage generation occur in this order:
+1. Raw Generation
+2. Lakes
+3. Local Modifications
+4. Underground Structures
+5. Surface Structures
+6. Strongholds
+7. Underground Ores
+8. Underground Decoration
+9. Fluid Springs
+10. Vegetal Decoration
+11. Top Layer Modification
