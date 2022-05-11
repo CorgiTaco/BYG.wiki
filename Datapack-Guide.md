@@ -26,12 +26,30 @@ The datapack structure is as follows: `datapack/data/namespace(modid)/worldgen/w
 
 
 
+![image](https://user-images.githubusercontent.com/66983020/167767424-171a118a-2b18-4407-ab1f-ddcce4948dc6.png)
 
+within each of these directories are configurations for the different types of world gen objects
 
-
-![image](https://user-images.githubusercontent.com/66983020/167766724-1f4aac7c-1efb-4b73-b0a1-7d74bffcfcae.png)
-
-
-## Modifying Placed Features(ie. Ore/Floral/Tree Generation)
-
-
+## `biome` 
+Biomes contain the following information in the Minecraft world:
+* Carvers - These are the small caves that generate and should not be confused with noise caves. They have both `air` & `liquid` filling blocks.
+* Category - The category most related to this biome. Bare in mind Category as of 1.18 has been replaced with biome tags in most places within MC, and is marked for removal in 1.19! Category may be any of the following values:
+`none`,
+`taiga`,
+`extreme_hills`,
+`jungle`,
+`mesa`,
+`plains`,
+`savanna`,
+`icy`,
+`the_end`,
+`beach`,
+`forest`,
+`ocean`,
+`desert`,
+`river`,
+`swamp`,
+`mushroom`,
+`nether`,
+`underground`,
+`mountain`.
