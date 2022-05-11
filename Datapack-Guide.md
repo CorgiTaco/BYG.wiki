@@ -69,7 +69,8 @@ Biomes contain the following information used by the Minecraft world:
 
 #### `features`
 
-* 11 lists of `placed_feature`s for each generation step of the `FEATURES` generation stage. The json & `FEATURES` generation stage generation occur in this order:
+* 11 lists of `placed_feature`s for each generation step of the `FEATURES` generation stage.
+* The json & `FEATURES` generation stage generation occur in this order:
 1. Raw Generation
 2. Lakes
 3. Local Modifications
