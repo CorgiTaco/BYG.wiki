@@ -95,3 +95,13 @@ Biomes contain the following information used by the Minecraft world:
 * A map of the mob category to a list of entity Spawner Data. 
 #### `temperature` 
 * The temperature of the biome, typically in the range of -0.5 - 2.0.
+
+## `configured_carver`
+* The "little"(in comparison to 1.18's noise caves) aka legacy caves that generate in the world.
+#### `type`
+* The carver object's ID that we'll be configuring with `config`
+
+#### `config`
+* The configuration for the carver object we're calling in `type`
+
+##
