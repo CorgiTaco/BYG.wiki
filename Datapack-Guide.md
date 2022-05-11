@@ -31,6 +31,8 @@ The datapack structure is as follows: `datapack/data/namespace(modid)/worldgen/w
 within each of these directories are configurations for the different types of world gen objects
 
 ## `biome` 
+
+
 Biomes contain the following information used by the Minecraft world:
 * `carvers` - These are the small caves that generate and should not be confused with noise caves. They have both `air` & `liquid` filling stages and use several `configured_carver`.
 * `category` - The category most related to this biome. Bare in mind Category as of 1.18 has been replaced with biome tags in most places within MC, and is marked for removal in 1.19! Category may be any of the following values:
@@ -67,3 +69,6 @@ Biomes contain the following information used by the Minecraft world:
 9. Fluid Springs
 10. Vegetal Decoration
 11. Top Layer Modification
+
+* `precipitation` - The precipitation in this biome. May be one the following values: `none`, `snow`, `rain`
+* `spawn_costs` -
