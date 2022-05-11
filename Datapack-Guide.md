@@ -102,6 +102,7 @@ Biomes contain the following information used by the Minecraft world:
 * The carver object's ID that we'll be configuring with `config`
 
 #### `config`
-* The configuration for the carver object we're calling in `type`
+* The configuration/settings for the carver object we're calling in `type`
 
-##
+## `configured_structure_feature`
+* The structures that generate in the world
