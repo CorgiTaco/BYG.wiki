@@ -70,5 +70,9 @@ Biomes contain the following information used by the Minecraft world:
 10. Vegetal Decoration
 11. Top Layer Modification
 
-* `precipitation` - The precipitation in this biome. May be one the following values: `none`, `snow`, `rain`
-* `spawn_costs` -
+* `precipitation` - The precipitation in this biome. May be one of the following values: `none`, `snow`, `rain`
+* `spawn_costs` - Takes a list of entity registry ID's and have 2 arguments:
+1. `energy_budget` - Determines the total amount of entities that can spawn in a location, based on their current cost (e.g. a cost of 0.1 and a max total of 1 means at most ten entities can spawn in the given location).
+2. `charge` - Determines the cost per entity towards the maximum spawn cap.
+* `spawners` - A map of the mob category to a list of entity Spawner Data. 
+* `temperature` - The temperature of the biome, typically in the range of -0.5 - 2.0.
