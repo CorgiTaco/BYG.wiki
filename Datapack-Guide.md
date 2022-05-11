@@ -35,9 +35,12 @@ within each of these directories are configurations for the different types of w
 
 Biomes contain the following information used by the Minecraft world:
 #### `carvers`
-* These are the small caves that generate and should not be confused with noise caves. They have both `air` & `liquid` filling stages and use a list of `configured_carver`.
+* These are the small caves that generate and should not be confused with noise caves. 
+* Have both `air` & `liquid` filling stages and use a list of `configured_carver`.
 #### `category`
-* The category most related to this biome. Bare in mind Category as of 1.18 has been replaced with biome tags in most places within MC, and is marked for removal in 1.19! Category may be any of the following values:
+* The category most related to this biome.
+* Bare in mind Category as of 1.18 has been replaced with biome tags in most places within MC, and is marked for removal in 1.19!
+* Category may be any of the following values:
 `none`,
 `taiga`,
 `extreme_hills`,
