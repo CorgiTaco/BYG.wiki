@@ -34,8 +34,10 @@ within each of these directories are configurations for the different types of w
 
 
 Biomes contain the following information used by the Minecraft world:
-* `carvers` - These are the small caves that generate and should not be confused with noise caves. They have both `air` & `liquid` filling stages and use a list of `configured_carver`.
-* `category` - The category most related to this biome. Bare in mind Category as of 1.18 has been replaced with biome tags in most places within MC, and is marked for removal in 1.19! Category may be any of the following values:
+#### `carvers`
+* These are the small caves that generate and should not be confused with noise caves. They have both `air` & `liquid` filling stages and use a list of `configured_carver`.
+#### `category`
+* The category most related to this biome. Bare in mind Category as of 1.18 has been replaced with biome tags in most places within MC, and is marked for removal in 1.19! Category may be any of the following values:
 `none`,
 `taiga`,
 `extreme_hills`,
@@ -55,9 +57,16 @@ Biomes contain the following information used by the Minecraft world:
 `nether`,
 `underground`,
 `mountain`.
-* `downfall` - effectively humidity and is used by fire to determine the flammability in this biome, higher value means more humid.
-* `effects` - The CLIENT ONLY information stored within this biome.
-* `features` - 11 lists of `placed_feature`s for each generation step of the `FEATURES` generation stage. The json & `FEATURES` generation stage generation occur in this order:
+#### `downfall` 
+* Effectively humidity and is used by fire to determine the flammability in this biome, higher value means more humid.
+
+
+#### `effects`
+* The CLIENT ONLY information stored within this biome.
+
+#### `features`
+
+* 11 lists of `placed_feature`s for each generation step of the `FEATURES` generation stage. The json & `FEATURES` generation stage generation occur in this order:
 1. Raw Generation
 2. Lakes
 3. Local Modifications
@@ -70,9 +79,15 @@ Biomes contain the following information used by the Minecraft world:
 10. Vegetal Decoration
 11. Top Layer Modification
 
-* `precipitation` - The precipitation in this biome. May be one of the following values: `none`, `snow`, `rain`
-* `spawn_costs` - Takes a list of entity registry ID's and have 2 arguments:
+#### `precipitation`
+* The precipitation in this biome. May be one of the following values: `none`, `snow`, `rain`
+
+#### `spawn_costs` 
+* Takes a list of entity registry ID's and have 2 arguments:
 1. `energy_budget` - Determines the total amount of entities that can spawn in a location, based on their current cost (e.g. a cost of 0.1 and a max total of 1 means at most ten entities can spawn in the given location).
 2. `charge` - Determines the cost per entity towards the maximum spawn cap.
-* `spawners` - A map of the mob category to a list of entity Spawner Data. 
-* `temperature` - The temperature of the biome, typically in the range of -0.5 - 2.0.
+
+#### `spawners`
+* A map of the mob category to a list of entity Spawner Data. 
+#### `temperature` 
+* The temperature of the biome, typically in the range of -0.5 - 2.0.
