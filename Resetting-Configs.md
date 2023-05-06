@@ -1,3 +1,5 @@
+This page shows how to delete/reset the BYG config directory for various launchers.
+
 # Vanilla Launcher
 ![Vanilla Reset Configs](https://user-images.githubusercontent.com/66983020/236602327-3ac04b88-1a5d-472c-b017-fc63d29adde7.gif)
 
